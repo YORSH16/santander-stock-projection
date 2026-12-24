@@ -1,0 +1,14 @@
+{
+  "ticker": "SAN",
+  "last_updated": "Pendiente de primera ejecución",
+  "consensus": "Mantener / Compra moderada",
+  "summary": "Aún no se ha ejecutado el script de actualización automática con Gemini. Ejecuta update_ai_notes.py o activa el workflow en GitHub Actions para generar el análisis más reciente basado en noticias y consenso de analistas.",
+  "bullish_points": [
+    "Diversificación geográfica entre Europa y América Latina.",
+    "Solidez de capital y política de dividendos/recompras."
+  ],
+  "risk_points": [
+    "Sensibilidad de márgenes ante recortes en tasas de interés.",
+    "Exposición a volatilidad macroeconómica en mercados emergentes."
+  ]
+}
