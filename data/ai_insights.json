@@ -1,14 +1,16 @@
 {
   "ticker": "SAN",
-  "last_updated": "Pendiente de primera ejecución",
-  "consensus": "Mantener / Compra moderada",
-  "summary": "Aún no se ha ejecutado el script de actualización automática con Gemini. Ejecuta update_ai_notes.py o activa el workflow en GitHub Actions para generar el análisis más reciente basado en noticias y consenso de analistas.",
+  "last_updated": "2026-12-24",
+  "consensus": "Mantener",
+  "summary": "Banco Santander muestra un sentimiento de mercado neutral apoyado por el avance general de las acciones financieras y los ADRs europeos. Sin embargo, enfrenta desafíos macroeconómicos recientes, incluyendo nuevas pruebas de tipos de interés del BCE y exposición a operaciones complejas en economías emergentes.",
   "bullish_points": [
-    "Diversificación geográfica entre Europa y América Latina.",
-    "Solidez de capital y política de dividendos/recompras."
+    "Impulso positivo general en el sector financiero y en los ADRs europeos cotizados en EE. UU.",
+    "Reconocimiento en análisis destacados del sector junto a otras grandes entidades bancarias europeas.",
+    "Resiliencia operativa en diversos mercados geográficos clave como Europa y América Latina."
   ],
   "risk_points": [
-    "Sensibilidad de márgenes ante recortes en tasas de interés.",
-    "Exposición a volatilidad macroeconómica en mercados emergentes."
+    "Consenso de analistas en Yahoo Finance inclinado hacia la recomendación de mantener.",
+    "Exposición a nuevas pruebas y presiones sobre los tipos de interés por parte del Banco Central Europeo (ECB).",
+    "Riesgos sistémicos asociados a rescates financieros en economías emergentes donde opera la banca."
   ]
 }
